@@ -4,10 +4,12 @@
 - Release branches: <code>release/*</code>
 - Bug fix branches: <code>bugfix/*</code>
 - Feature branches: <code>feature/*</code>
+- Test branches: <code>test/*</test>
 
 ## Branch naming conventions
 - Bugfix branches: <code>bugfix/*</code>
 - Feature branches: <code>feature/*</code>
+- Test branches: <code>test/*</test>
 
 ## How to push to the repository
 - Create a new branch from the <code>development</code> branch
